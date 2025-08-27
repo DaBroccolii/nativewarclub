@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "nativewarclub",
+	"version": "${version}",
+	"name": "NativeWarClub",
+	"description": "Native American Gunstock War Club",
+	"authors": [
+		"DaBroccolii"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/DaBroccolii/nativewarclub"
+	},
+	"license": "MIT",
+	"icon": "assets/nativewarclub/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.broc.nativewarclub.NativeWarClub"
+		],
+		"fabric-datagen": [
+			"net.broc.nativewarclub.NativeWarClubDataGenerator"
+		],
+      "client": [
+        "net.broc.nativewarclub.NativeWarClubClient"
+      ]
+	},
+	"mixins": [
+		"nativewarclub.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
