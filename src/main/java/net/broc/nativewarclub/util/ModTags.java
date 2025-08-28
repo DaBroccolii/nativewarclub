@@ -1,0 +1,25 @@
+package net.broc.nativewarclub.util;
+
+import net.broc.nativewarclub.NativeWarClub;
+import net.minecraft.block.Block;
+import net.minecraft.item.Item;
+import net.minecraft.registry.RegistryKeys;
+import net.minecraft.registry.tag.TagKey;
+import net.minecraft.util.Identifier;
+
+public class ModTags {
+
+    public static class Blocks {
+        public static final TagKey<Block> NEEDS_CLUB_HEAD_TOOL = createTag("needs_club_head_tool");
+        public static final TagKey<Block> INCORRECT_FOR_CLUB_HEAD_TOOL = createTag("incorrect_for_club_head_tool");
+
+        private static TagKey<Block> createTag(String name) {
+            return TagKey.of(RegistryKeys.BLOCK, Identifier.of(NativeWarClub.MOD_ID, name));
+        }
+
+    }
+
+    public static TagKey<Item> createTag(String name) {
+        return TagKey.of(RegistryKeys.ITEM, Identifier.of(NativeWarClub.MOD_ID, name));
+    }
+}
